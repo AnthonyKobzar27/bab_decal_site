@@ -73,11 +73,9 @@ export default function PoliciesPage() {
 
       <PolicySection id="project" title="Course Project">
         <p>
-          The course project is the centerpiece of the Decal. Teams of 2–4 students design and
-          build a decentralized application over the second half of the semester, culminating in a
-          live demo at the end-of-semester showcase. See the{" "}
-          <a href="/course-project">Course Project</a> page for full details, milestones, and
-          grading rubric.
+          The course project adds a Rust integration on top of{" "}
+          <a href="/project-1">Project 1</a>. See the{" "}
+          <a href="/course-project">Course Project</a> page for what to build and what to submit.
         </p>
       </PolicySection>
 
